@@ -52,3 +52,18 @@ My role: I was mainly responsible for the route-finding engine. I implemented th
 and the graph construction over the campus’s indoor nodes and edges,
 including the step-free option that excludes stair edges, and wrote its unit tests.
 {{< /card >}}
+
+{{< card
+  title="Pysp: A Zero-Dependency Scheme-like Lisp Interpreter in Python"
+  tech="Python / LISP"
+  url="https://github.com/lillian0x/pysp"
+>}}
+
+A lightweight, Scheme-inspired Lisp interpreter written from scratch in pure Python 
+with zero external dependencies.
+
+It features a clean 3-stage pipeline (regex-based lexer,recursive descent parser, and evaluator), 
+lexical scoping with closures, and an interactive REPL supporting multi-line input and Emacs keybindings. 
+
+Built with reproducible Nix dev environments and automated formatting/linting via Ruff.
+{{</card>}}
